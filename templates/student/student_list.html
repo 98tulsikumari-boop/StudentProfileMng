@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}Student List{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2 class="text-center mb-4">Student List</h2>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Age</th>
+                <th>Image</th>
+                <th>View</th>
+            </tr>
+        </thead>
+        <tbody id="studentList">
+            {% include 'partial/student_rows.html' %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

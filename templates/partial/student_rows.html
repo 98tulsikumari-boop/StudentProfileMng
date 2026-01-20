@@ -1,0 +1,9 @@
+{% for student in students %}
+<tr>
+    <td>{{ student.name }}</td>
+    <td>{{ student.email }}</td>
+    <td>{{ student.age }}</td>
+    <td>{% if student.profile_image %}<img src="{{ student.profile_image.url }}" width="60" height="80">{% else %}No Image{% endif %}</td>
+    <td><a href="{% url 'student_detail' student.id %}">View</a></td>
+</tr>
+{% endfor %}

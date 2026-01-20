@@ -1,0 +1,32 @@
+{% extends 'base.html' %} 
+{% block title %}Student Management Application{% endblock %} 
+ {% block content %}
+ <div class="container mt-4 fs-2">
+    <h2 class="text-center"><u>Fill all fields</u></h2>
+    <form method="post" id="studentForm" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label class="form-label">Student Name</label>
+            <input type="hidden" name="student_id" id="student_id">
+            <input type="text" class="form-control" id="student_name" name="student_name">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="student_email" name="student_email">
+        </div><br>
+        <div class="mb-3">
+            <label class="form-label">Student Age</label>
+            <input type="number" class="form-control" id="student_age" name="student_age">
+        </div><br>
+        <div class="mb-3">
+            <label class="form-label">Student Image</label>
+            <input type="file" class="form-control" id="profile_image" name="profile_image">
+        </div><br>
+        <button type="submit" class="btn btn-primary" id="btnRegister" name="btnRegister">Add</button>
+        <br>
+        
+    </form><br>
+    <div id="acknowledge"></div><br>
+    <div id="uploadedImage"></div>
+ </div><br>
+ {% endblock %}
